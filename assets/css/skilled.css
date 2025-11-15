@@ -1,0 +1,175 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 38.75px 165px 0px 165px;
+  img {
+    width: 111.16799926757812px;
+  }
+  nav {
+    p {
+      background-color: #13183f;
+      color: #ffffff;
+      padding: 14px 32px 14px 32px;
+      border-radius: 28px;
+      opacity: 1;
+    }
+  }
+}
+
+.container {
+    max-width: 1110px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 185px;
+  margin-left: 165px;
+
+  h1 {
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 56px;
+    letter-spacing: 0px;
+    margin-bottom: 29px;
+  }
+  p {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: #83869a;
+    margin-bottom: 40px;
+  }
+  a {
+    background: linear-gradient(#ff6f48, #f02aa6);
+    padding: 19px 31px;
+    border-radius: 28px;
+    text-decoration: none;
+    color: #ffffff;
+  }
+
+  img {
+    position: absolute;
+    top: 0px;
+  }
+}
+.backround-section {
+  background: linear-gradient(180deg, #ffffff 0%, #f0f1ff 100%);
+  width: 1440px !important;
+}
+
+.contain {
+  max-width: 1110px;
+  margin-top: 300px;
+  margin: 300px 165px 0px 165px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+
+  .check {
+    width: 350px;
+    height: 322px;
+    opacity: 1;
+    background: linear-gradient(#ff6f48, #f02aa6);
+    border-radius: 15px;
+    margin-right: 20px;
+    margin-bottom: 56px;
+    h3 {
+      padding: 64px 32px 138px 32px;
+      font-family: Plus Jakarta Sans;
+      font-weight: 800;
+      font-style: ExtraBold;
+      font-size: 32px;
+      line-height: 40px;
+      letter-spacing: 0px;
+      color: #ffffff;
+    }
+  }
+}
+
+.card {
+  width: 350px;
+  height: 322px;
+  opacity: 1;
+  background: #ffffff;
+  border-radius: 15px;
+  margin-right: 20px;
+  margin-bottom: 56px;
+  box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.08);
+
+  img {
+    position: relative;
+    top: -27px;
+    width: 56px;
+    height: 56px;
+    opacity: 1;
+    margin-left: 32px;
+  }
+  .text {
+    width: 286px;
+    height: 218px;
+    margin-left: 32px;
+    opacity: 1;
+    display: flex;
+    flex-direction: column;
+  }
+  h5 {
+    margin-top: 0px;
+
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    color: #13183f;
+  }
+  p {
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    color: #83869a;
+    margin-top: 24px;
+    margin-bottom: 24px;
+  }
+  a {
+    text-decoration: none;
+    color: #f74780;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 18px;
+    line-height: 28px;
+    letter-spacing: 0px;
+    margin-left: 32px;
+  }
+}
+footer {
+  background-color: #13183f;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1440px;
+  padding: 32px 165px;
+  opacity: 1;
+  a {
+    background: linear-gradient(#4851ff, #f02aa6);
+    padding: 19px 31px;
+    border-radius: 28px;
+    text-decoration: none;
+    color: #ffffff;
+  }
+}
